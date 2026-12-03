@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.cascade",
   "repo": "NDesumeur/neodex-plugin-cascade",
-  "version": "1.4.0",
-  "sha256": "9368d02ceac812c8b9046bb2f12c6424b2077e76a2455a43d1f329252cd17d5a",
-  "approvedAt": "2026-11-25T17:16:40.815Z",
+  "version": "1.4.1",
+  "sha256": "f4349aeb62070ebcda10a3f6e5ecfbbb806c43bb2e5f52c6b6cd687f1d32c25f",
+  "approvedAt": "2026-12-03T13:21:53.971Z",
   "neobase": ">=4.0.0",
-  "signature": "Y4v+u4y5l8BcFF5B08iehAD6jJV/3IaYMN32rCeUSwjOjfIYBUf42lBFcnaFyS6EWz8kzM7yu/7Err+T8zgDAg=="
+  "signature": "iRIPp/9wFakS6usZDk2hnKGp5MEjQCBPLmovbki/7TUYWjMj0hbiyybpXskS2w4jwaOkaCGqeiVru19SIhQpDg=="
 }
